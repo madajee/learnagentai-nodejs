@@ -1,0 +1,17 @@
+{
+  "name": "hotelreservationagent",
+  "version": "1.0.0",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node agent.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^18.0.10"
+  }
+}
